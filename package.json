@@ -1,0 +1,11 @@
+{
+  "name": "mini-n8n-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "18.x"
+  },
+  "scripts": {
+    "lint": "echo ok"
+  }
+}
